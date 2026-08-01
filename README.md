@@ -2,16 +2,8 @@
 
 > **An edge-deployable Machine Learning Network Intrusion Detection System (NIDS) powered by XGBoost.**
 
-> *"The Palantíri were seeing stones capable of observing distant lands."*  
+> *"The Palantíri were seeing stones capable of observing distant lands."*
 > Inspired by Tolkien's legendary artifacts, **Palantir** continuously watches over network traffic, identifying malicious behaviour before it becomes a threat.
-
----
-
-![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
-![C++](https://img.shields.io/badge/C++-17-blue.svg)
-![XGBoost](https://img.shields.io/badge/XGBoost-Latest-success.svg)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-Latest-orange.svg)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
 
 ---
 
@@ -27,18 +19,20 @@ The long-term objective is to deploy the entire system on a **Raspberry Pi**, cr
 
 # ✨ Features
 
-| Feature | Status | Description |
-|:--------|:------:|:------------|
-| 📡 Live Packet Capture | 🚧 | Capture packets from a network interface using Scapy or libpcap |
-| 🔬 Feature Extraction | 🚧 | Generate the 41 NSL-KDD network features |
-| 🤖 Machine Learning | 🚧 | XGBoost classifier for intrusion detection |
-| ⚡ Real-Time Inference | 🚧 | Low-latency prediction pipeline |
-| 📊 Exploratory Data Analysis | 🚧 | Comprehensive dataset analysis and visualisation |
-| 📈 Hyperparameter Optimisation | 🚧 | Randomised hyperparameter search with cross-validation |
-| 📝 Alert Logging | 🚧 | JSON-based logging with timestamps and predictions |
-| 🖥️ REST API | 📅 Planned | Expose predictions through an API |
-| 📈 Dashboard | 📅 Planned | Live traffic monitoring dashboard |
-| 🍓 Raspberry Pi Deployment | 📅 Planned | Edge deployment for continuous monitoring |
+| Feature                        | Status     | Description                                                     |
+| ------------------------------ | ---------- | --------------------------------------------------------------- |
+| 📡 Live Packet Capture         | 🚧         | Capture packets from a network interface using Scapy or libpcap |
+| 🔬 Feature Extraction          | 🚧         | Generate the 41 NSL-KDD network features                        |
+| 🤖 Machine Learning            | 🚧         | XGBoost classifier for intrusion detection                      |
+| ⚡ Real-Time Inference          | 🚧         | Low-latency prediction pipeline                                 |
+| 📊 Exploratory Data Analysis   | ✅          | Completed initial data exploration and analysis                 |
+| 🧹 Data Cleaning               | ✅          | Dataset cleaned and prepared for preprocessing                  |
+| ⚙️ Data Preprocessing          | 🚧         | Encoding and preprocessing pipeline in progress                 |
+| 📈 Hyperparameter Optimisation | ⏳          | Randomised hyperparameter search with cross-validation          |
+| 📝 Alert Logging               | ⏳          | JSON-based logging with timestamps and predictions              |
+| 🖥️ REST API                   | 📅 Planned | Expose predictions through an API                               |
+| 📈 Dashboard                   | 📅 Planned | Live traffic monitoring dashboard                               |
+| 🍓 Raspberry Pi Deployment     | 📅 Planned | Edge deployment for continuous monitoring                       |
 
 ---
 
@@ -81,6 +75,9 @@ The long-term objective is to deploy the entire system on a **Raspberry Pi**, cr
                      │
                      ▼
       Exploratory Data Analysis (EDA)
+                     │
+                     ▼
+              Data Cleaning
                      │
                      ▼
             Data Preprocessing
@@ -144,13 +141,13 @@ palantir/
 
 Palantir is trained using the **NSL-KDD** dataset, one of the most widely used benchmark datasets for Network Intrusion Detection Systems.
 
-| Metric | Value |
-|:-------|:------|
-| Training Samples | 125,973 |
-| Testing Samples | 22,544 |
-| Input Features | 41 |
-| Labels | Normal + Attack Types |
-| Attack Categories | DoS, Probe, R2L, U2R |
+| Metric            | Value                 |
+| ----------------- | --------------------- |
+| Training Samples  | 125,973               |
+| Testing Samples   | 22,544                |
+| Input Features    | 41                    |
+| Labels            | Normal + Attack Types |
+| Attack Categories | DoS, Probe, R2L, U2R  |
 
 Dataset:
 
@@ -160,30 +157,30 @@ https://www.unb.ca/cic/datasets/nsl.html
 
 # 🛠️ Technology Stack
 
-| Component | Technology |
-|:----------|:-----------|
-| Programming Language | Python |
-| High Performance Components | C++17 |
-| Machine Learning | XGBoost |
-| ML Utilities | scikit-learn |
-| Data Processing | pandas, NumPy |
-| Visualisation | Matplotlib, Seaborn |
-| Packet Capture | Scapy / libpcap |
-| Model Persistence | Joblib |
-| Notebook Environment | Jupyter |
+| Component                   | Technology          |
+| --------------------------- | ------------------- |
+| Programming Language        | Python              |
+| High Performance Components | C++17               |
+| Machine Learning            | XGBoost             |
+| ML Utilities                | scikit-learn        |
+| Data Processing             | pandas, NumPy       |
+| Visualisation               | Matplotlib, Seaborn |
+| Packet Capture              | Scapy / libpcap     |
+| Model Persistence           | Joblib              |
+| Notebook Environment        | Jupyter             |
 
 ---
 
 # 📈 Performance Targets
 
-| Metric | Target |
-|:-------|:-------|
-| Accuracy | > 99% |
-| Precision | > 95% |
-| Recall | > 95% |
-| F1 Score | > 0.95 |
-| Inference Time | < 10 ms |
-| Model Size | < 100 MB |
+| Metric         | Target   |
+| -------------- | -------- |
+| Accuracy       | > 99%    |
+| Precision      | > 95%    |
+| Recall         | > 95%    |
+| F1 Score       | > 0.95   |
+| Inference Time | < 10 ms  |
+| Model Size     | < 100 MB |
 
 ---
 
@@ -191,46 +188,47 @@ https://www.unb.ca/cic/datasets/nsl.html
 
 The project follows a complete machine learning lifecycle.
 
-- Data exploration and understanding
-- Exploratory Data Analysis (EDA)
-- Data cleaning
-- Feature engineering
-- Data preprocessing
-- Model training
-- Hyperparameter optimisation
-- Model evaluation
-- Model deployment
-- Real-time intrusion detection
+* ✅ Data exploration and understanding
+* ✅ Exploratory Data Analysis (EDA)
+* ✅ Data cleaning
+* 🚧 Data preprocessing
+* ⏳ Feature engineering
+* ⏳ Model training
+* ⏳ Hyperparameter optimisation
+* ⏳ Model evaluation
+* ⏳ Model deployment
+* ⏳ Real-time intrusion detection
 
 ---
 
 # 🚀 Current Progress
 
-| Module | Status |
-|:-------|:------:|
-| Dataset Preparation | ✅ |
-| Exploratory Data Analysis | 🚧 |
-| Data Preprocessing | ⏳ |
-| Feature Engineering | ⏳ |
-| Model Training | ⏳ |
-| Model Evaluation | ⏳ |
-| Real-Time Detection | ⏳ |
-| Raspberry Pi Deployment | 📅 |
+| Module                    | Status     |
+| ------------------------- | ---------- |
+| Dataset Preparation       | ✅          |
+| Exploratory Data Analysis | ✅          |
+| Data Cleaning             | ✅          |
+| Data Preprocessing        | 🚧         |
+| Feature Engineering       | ⏳          |
+| Model Training            | ⏳          |
+| Model Evaluation          | ⏳          |
+| Real-Time Detection       | ⏳          |
+| Raspberry Pi Deployment   | 📅 Planned |
 
 ---
 
 # 🔮 Future Improvements
 
-- SHAP model explainability
-- REST API
-- Web dashboard
-- Docker support
-- Continuous model retraining
-- Real-time packet visualisation
-- SIEM integration
-- Multiple network interface support
-- GPU training support
-- ONNX model export
+* SHAP model explainability
+* REST API
+* Web dashboard
+* Docker support
+* Continuous model retraining
+* Real-time packet visualisation
+* SIEM integration
+* Multiple network interface support
+* GPU training support
+* ONNX model export
 
 ---
 
@@ -244,23 +242,25 @@ The Raspberry Pi is **not intended for model training**. Instead, training is pe
 
 Responsible for:
 
-- Exploratory Data Analysis
-- Feature Engineering
-- Model Training
-- Hyperparameter Optimisation
-- Model Evaluation
-- Model Export
+* Exploratory Data Analysis
+* Data Cleaning
+* Data Preprocessing
+* Feature Engineering
+* Model Training
+* Hyperparameter Optimisation
+* Model Evaluation
+* Model Export
 
 ## Raspberry Pi
 
 Responsible for:
 
-- Live packet capture
-- Feature extraction
-- Data preprocessing
-- Real-time XGBoost inference
-- Alert generation
-- Event logging
+* Live packet capture
+* Feature extraction
+* Data preprocessing
+* Real-time XGBoost inference
+* Alert generation
+* Event logging
 
 ```text
                 Development PC
@@ -280,6 +280,9 @@ Responsible for:
                       │
                       ▼
              Feature Extraction
+                      │
+                      ▼
+             Preprocessing Pipeline
                       │
                       ▼
              XGBoost Prediction
@@ -304,8 +307,8 @@ This project is licensed under the **MIT License**.
 
 # ⭐ Acknowledgements
 
-- University of New Brunswick (UNB) for the NSL-KDD dataset.
-- The XGBoost development team.
-- The scikit-learn community.
-- The open-source networking and cybersecurity community.
-- J.R.R. Tolkien, whose Palantíri inspired the project's name and vision.
+* University of New Brunswick (UNB) for the NSL-KDD dataset.
+* The XGBoost development team.
+* The scikit-learn community.
+* The open-source networking and cybersecurity community.
+* J.R.R. Tolkien, whose Palantíri inspired the project's name and vision.
