@@ -3,7 +3,7 @@
 > **An edge-deployable Machine Learning Network Intrusion Detection System (NIDS) powered by XGBoost.**
 
 > *"The Palantíri were seeing stones capable of observing distant lands."*
-> Inspired by Tolkien's legendary artifacts of the Middle Earth, Palantir continuously watches beyond the visible horizon—monitoring network traffic, uncovering hidden threats, and revealing malicious activity before it becomes an incident."
+> Inspired by Tolkien's legendary artifacts of the Middle Earth, Palantir continuously watches beyond the visible horizon—monitoring network traffic, uncovering hidden threats, and revealing malicious activity before it becomes an incident.
 
 ---
 
