@@ -13,7 +13,7 @@ Palantir is a **real-time Machine Learning Network Intrusion Detection System (N
 
 Unlike traditional signature-based IDS solutions, Palantir combines packet inspection, feature engineering, and machine learning to identify suspicious network behaviour—even for attacks that do not exactly match known signatures.
 
-The long-term objective is to deploy the entire system on a **Raspberry Pi**, creating a lightweight, low-power edge intrusion detection device suitable for home labs, IoT environments, and small enterprise networks.
+While NSL-KDD provides a well-established benchmark for developing and validating the machine learning pipeline, it does not fully represent modern network traffic or contemporary cyber attacks. For this reason, the architecture has been designed to be model-agnostic, allowing future versions of Palantir to incorporate newer datasets and more advanced machine learning models without redesigning the overall system.
 
 ---
 
@@ -171,16 +171,20 @@ https://www.unb.ca/cic/datasets/nsl.html
 
 ---
 
-# 📈 Performance Targets
+# 📈 Performance Goals
 
-| Metric         | Target   |
-| -------------- | -------- |
-| Accuracy       | > 99%    |
-| Precision      | > 95%    |
-| Recall         | > 95%    |
-| F1 Score       | > 0.95   |
-| Inference Time | < 10 ms  |
-| Model Size     | < 100 MB |
+The primary objective of Palantir is to build a reliable, modular, and deployable intrusion detection system rather than maximize benchmark scores alone.
+
+Current research goals include:
+
+| Metric              | Goal                                                                          |
+| ------------------- | ----------------------------------------------------------------------------- |
+| High Recall         | Detect as many attacks as possible                                            |
+| Improved Precision  | Reduce false positives through feature engineering and threshold optimization |
+| Robust Evaluation   | Compare baseline and tuned models using multiple evaluation metrics           |
+| Real-Time Inference | Low-latency prediction suitable for edge deployment                           |
+| Modular Design      | Support future model replacement without changing the deployment pipeline     |
+
 
 ---
 
@@ -201,19 +205,32 @@ The project follows a complete machine learning lifecycle.
 
 ---
 
+# ⚠️ Dataset Limitations
+
+Palantir currently uses the **NSL-KDD** benchmark dataset because it remains one of the most widely used datasets for academic intrusion detection research and enables reproducible experimentation.
+
+However, NSL-KDD is derived from network traffic collected in the late 1990s and therefore does not fully represent modern enterprise or cloud-based network environments. While the resulting model provides a solid proof of concept for the machine learning pipeline, it is **not intended to serve as a production-ready intrusion detection model**.
+
+The long-term roadmap includes retraining and evaluating Palantir using more recent datasets, such as **CIC-IDS2017**, **CSE-CIC-IDS2018**, or other contemporary network intrusion datasets, while reusing the same packet capture, preprocessing, inference, and deployment architecture.
+
+---
+
 # 🚀 Current Progress
 
-| Module                    | Status     |
-| ------------------------- | ---------- |
-| Dataset Preparation       | ✅          |
-| Exploratory Data Analysis | ✅          |
-| Data Cleaning             | ✅          |
-| Data Preprocessing        | 🚧         |
-| Feature Engineering       | ⏳          |
-| Model Training            | ⏳          |
-| Model Evaluation          | ⏳          |
-| Real-Time Detection       | ⏳          |
-| Raspberry Pi Deployment   | 📅 Planned |
+| Module                    |     Status     |
+| ------------------------- | :------------: |
+| Dataset Preparation       |   ✅ Complete   |
+| Exploratory Data Analysis |   ✅ Complete   |
+| Data Preprocessing        |   ✅ Complete   |
+| Baseline Model Training   |   ✅ Complete   |
+| Hyperparameter Tuning     |   ✅ Complete   |
+| Model Evaluation Pipeline |   ✅ Complete   |
+| Threshold Optimization    |   ✅ Complete   |
+| Feature Selection         |   ✅ Complete   |
+| Feature Engineering       |    ⏳ Planned   |
+| Real-Time Packet Capture  |    ⏳ Planned   |
+| Live Feature Extraction   |    ⏳ Planned   |
+| Raspberry Pi Deployment   |   📅 Planned   |
 
 ---
 
